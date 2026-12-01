@@ -1,10 +1,10 @@
 {
-  "name": "helloapp",
+  "name": "my first render",
   "version": "1.0.0",
-  "description": "example node app for heroku ",
-  "main": "hello_app.js",
+  "description": "example node app on render ",
+  "main": "hello_server.js",
   "scripts": {
-  "start": "node hello_app.js"
+  "start": "node hello_server.js"
 },
   "repository": {
   "type": "git",
